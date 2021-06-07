@@ -1,1 +1,1 @@
-here update
+here update![hi](chrome://new-tab-page/icons/google_logo.svg?raw=true)
